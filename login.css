@@ -1,0 +1,111 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.817);
+}
+.form{
+    max-width: 320px;
+    width: 100%;
+    padding: 40px;
+    background-color: aliceblue;
+    border-radius:12px;
+    box-shadow: 0px 11px 31px rgba(0, 0, 0, 0.297);
+    animation: ease-in-out 1.5s LOG;
+}
+.D1{
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    font-weight:600px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.D2{
+position: relative;
+margin-bottom: 20px;
+}
+.D2.label{
+   position: absolute;
+   font-size: 12px;
+   top:-16px;
+   left: 12px;
+   color: #58bc82;
+   font-weight: 600;
+   transition: all 0.3s ease;
+   opacity: 0.7; 
+}
+.D2 input{
+    padding: 15px 20px;
+    font-size: 1rem;
+    width: 275px;
+    color: #333;
+    border:2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+.D2 input:focus{
+    border-color: cornflowerblue;
+    box-shadow: 0 o 10px rgb(116, 160, 133);
+}
+.D2 input:focus+.label{
+    top: -20px;
+    font-size: 11px;
+    color: #58bc82;
+    opacity: 1;
+}
+.aa{
+    text-align: right;
+    margin-bottom: 20px;
+}
+.aa a {
+    font-size: 8px;
+    color: #58bc82;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.aa a:hover{
+    color: #58bc82;
+}
+.submit{
+    width: 100%;
+    padding: 15px;
+    background-color:blue ;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size:1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.submit:hover{
+    background-color: aqua;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px cornflowerblue;
+}
+.sign{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
+.sign a{
+color: #58bc82;
+text-decoration: none;
+font-weight: 600;
+transition: color 0.3 ease;
+}
+.sign a:hover{
+    color: #58bc82;
+}
+@keyframes LOG{
+    0%{opacity: 0;
+    transform: scale(0.9);}
+    100%{opacity: 1;
+    transform: scale(1);}
+    
+}
